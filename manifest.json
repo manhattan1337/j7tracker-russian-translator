@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "J7Tracker: перевод на русский",
+  "version": "1.0.0",
+  "description": "Автоматически показывает перевод постов J7Tracker на русский.",
+  "permissions": [],
+  "host_permissions": [
+    "https://j7tracker.io/*",
+    "https://translate.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://j7tracker.io/*", "https://www.j7tracker.io/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

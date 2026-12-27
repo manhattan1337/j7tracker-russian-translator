@@ -1,0 +1,12 @@
+/* Translation replaces the original post text in place. */
+.j7tr-pending {
+  opacity: .62;
+}
+
+/* Keep tickers, cashtags, handles, URLs and common symbols visible in red. */
+.j7tr-kept-term {
+  color: #ff4d5e !important;
+  text-decoration: underline wavy #ff4d5e !important;
+  text-underline-offset: 2px;
+  font-weight: 600;
+}
